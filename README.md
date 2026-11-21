@@ -16,10 +16,18 @@ sudo snap install obsidian --classic
 
 Ya da [obsidian.md](https://obsidian.md) adresinden manuel olarak indir.
 
-### 2. Repoyu klonla
+### 2. Şablondan kendi reponu oluştur ve klonla
+
+GitHub CLI (`gh`) kuruluysa terminalden tek komutla oluşturup klonlayabilirsin (repo adında boşluk bırakma):
 
 ```bash
-git clone https://github.com/Anatolia-Aero-Design/aad-quests.git
+gh repo create REPO-ADINIZ --template="Anatolia-Aero-Design/aad-quests" --public --clone
+```
+
+Ya da tarayıcıdan sağ üstteki **Use this template > Create a new repository** butonuna tıklayıp kendi reponu oluşturduktan sonra klonlayabilirsin:
+
+```bash
+git clone https://github.com/KULLANICI-ADINIZ/REPO-ADINIZ.git
 ```
 
 ### 3. `Quests` klasörünü Obsidian'da aç
@@ -29,6 +37,16 @@ git clone https://github.com/Anatolia-Aero-Design/aad-quests.git
 Obsidian'ı aç → **Open folder as vault** → `aad-quests/Quests` klasörünü seç.
 
 Bundan sonra sol panelde `INDEX` dosyasını aç ve oradan ilerle.
+
+### 4. Yaptıklarını kendi repona pushla
+
+Görevleri tamamladıkça değişikliklerini kendi GitHub repona gönder:
+
+```bash
+git add .
+git commit -m "Tamamlanan görev açıklaması"
+git push
+```
 
 ---
 
